@@ -7,20 +7,22 @@ image:
   height: 627
   alt: Wesley Clark, notes on building software with AI
 ---
-<header class="wrap intro">
+<div class="page">
+<header class="masthead">
   <h1>Wesley Clark</h1>
-  <p>I work across backend engineering, cloud infrastructure and applied machine learning. These are my notes on building software with AI, and what I learn along the way.</p>
+  <p>Notes on building software with AI, and what I learn along the way.</p>
 </header>
 <main>
 {%- assign articles = site.pages | where: "layout", "article" | where_exp: "p", "p.date" | sort: "date" | reverse -%}
 {%- for a in articles %}
-  <a class="cover entry" href="{{ a.url | relative_url }}" style="--cover: {{ a.color | default: '#f3b431' }}">
-    <article class="wrap">
-      <h2>{{ a.title }}</h2>
+  <article class="entry">
+    <time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: '%B %-d, %Y' }}</time>
+    <div>
+      <h2><a href="{{ a.url | relative_url }}">{{ a.title }}</a></h2>
       <p>{{ a.description }}</p>
-      <time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: '%B %-d, %Y' }}</time>
-    </article>
-  </a>
+    </div>
+  </article>
 {%- endfor %}
 </main>
-<footer class="wrap foot"><a href="https://github.com/wesleyclarkgit">See my projects on GitHub</a></footer>
+<footer class="foot"><a href="https://github.com/wesleyclarkgit">See my projects on GitHub</a></footer>
+</div>

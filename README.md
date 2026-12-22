@@ -12,6 +12,4 @@ The page goes live in a minute or two and the home page picks it up by date.
 
 To hide a draft, add `published: false` under the date. The file is still visible here, because this repo is public.
 
-Colors that go with the dark text: `#f3b431` yellow, `#8ec9ea` blue, `#93d3b0` green, `#f5a3a8` pink, `#c3b3f0` purple.
-
 Every article uses `assets/share-default.png` as its LinkedIn image unless it sets its own `image`, the way `overengineering-with-ai.md` does. Images are 1200 by 627.
