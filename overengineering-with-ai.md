@@ -113,8 +113,6 @@ Jev was already cheap, but this costs nothing to run. It also doesn’t need any
 
 Having the table also opened up a better idea. The builder now scores lineups against the payouts themselves: how many places pay, and how much each jump is worth. I haven’t proven that it makes more money yet, but it’s simpler, and I can follow every choice it makes.
 
-NFL, NBA and NHL builds run this way now. Baseball and MMA still use Jev.
-
 ## What I learned
 
 1. **Match the model to the task.** Jev struggled when I gave it numbers to predict from. It was excellent when I gave it words and a short list of answers.
