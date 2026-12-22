@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<header class="cover" style="--cover: {{ page.color | default: '#f3b431' }}">
+  <div class="wrap">
+    <a class="home" href="{{ '/' | relative_url }}">Wesley Clark</a>
+    <h1>{{ page.title }}</h1>
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+  </div>
+</header>
+<main class="wrap prose">
+{{ content }}
+</main>
+<footer class="wrap foot">
+  <a href="{{ '/' | relative_url }}">All articles</a>
+  <a href="https://github.com/wesleyclarkgit">GitHub</a>
+</footer>
