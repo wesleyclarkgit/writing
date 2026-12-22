@@ -1,0 +1,29 @@
+title: Wesley Clark
+description: Notes on building software with AI, and what I learn along the way.
+url: https://wesleyclarkgit.github.io
+baseurl: /writing
+lang: en-US
+author:
+  name: Wesley Clark
+  url: https://github.com/wesleyclarkgit
+
+# The file name becomes the link: my-article.md is published at /writing/my-article
+permalink: /:title
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+
+defaults:
+  - scope:
+      path: "*.md"
+    values:
+      layout: article
+      image:
+        path: /assets/share-default.png
+        width: 1200
+        height: 627
+        alt: Wesley Clark, notes on building software with AI

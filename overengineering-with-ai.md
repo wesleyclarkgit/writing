@@ -1,6 +1,14 @@
-# Overengineering with AI: what I learned from adding Jev and taking it out
-
-*Wesley Clark, December 2026*
+---
+title: "Overengineering with AI: what I learned from adding Jev and taking it out"
+description: I added an AI model called Jev to my fantasy sports software. It worked well, then I found that simpler methods worked just as well and cost less.
+date: 2026-12-21
+color: "#f3b431"
+image:
+  path: /assets/overengineering-with-ai.png
+  width: 1200
+  height: 627
+  alt: "Overengineering with AI: what I learned from adding Jev and taking it out, by Wesley Clark"
+---
 
 I build software for daily fantasy sports. It simulates games, builds a big pool of lineups, and picks which ones to enter in which contests. In September I added an AI model called Jev to the middle of that. It turned out to be great at classification, so I put it to work. Then I found that simpler, traditional methods worked just as well and cost less. I overengineered it, and I’m glad I did, because building with it is how I learned what it’s good for.
 

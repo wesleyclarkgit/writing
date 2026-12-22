@@ -1,0 +1,26 @@
+---
+layout: default
+title: Writing
+image:
+  path: /assets/share-default.png
+  width: 1200
+  height: 627
+  alt: Wesley Clark, notes on building software with AI
+---
+<header class="wrap intro">
+  <h1>Wesley Clark</h1>
+  <p>I work across backend engineering, cloud infrastructure and applied machine learning. These are my notes on building software with AI, and what I learn along the way.</p>
+</header>
+<main>
+{%- assign articles = site.pages | where: "layout", "article" | where_exp: "p", "p.date" | sort: "date" | reverse -%}
+{%- for a in articles %}
+  <a class="cover entry" href="{{ a.url | relative_url }}" style="--cover: {{ a.color | default: '#f3b431' }}">
+    <article class="wrap">
+      <h2>{{ a.title }}</h2>
+      <p>{{ a.description }}</p>
+      <time datetime="{{ a.date | date: '%Y-%m-%d' }}">{{ a.date | date: '%B %-d, %Y' }}</time>
+    </article>
+  </a>
+{%- endfor %}
+</main>
+<footer class="wrap foot"><a href="https://github.com/wesleyclarkgit">See my projects on GitHub</a></footer>
